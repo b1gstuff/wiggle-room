@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+  <key>com.apple.security.files.user-selected.read-write</key><true/>
+  <key>com.apple.security.temporary-exception.files.home-relative-path.read-write</key>
+  <array>
+    <string>/.npm/_cacache/content-v2/sha512/</string>
+    <string>/.npm/_cacache/index-v5/</string>
+    <string>/Library/Caches/pip/http-v2/</string>
+    <string>/Library/Caches/pip/http/</string>
+    <string>/Library/Caches/Yarn/v6/.tmp/</string>
+    <string>/Library/Caches/Homebrew/downloads/</string>
+    <string>/Library/Caches/com.spotify.client/Data/</string>
+    <string>/Library/Caches/Codex/Default/Cache/Cache_Data/</string>
+    <string>/Library/Caches/Codex/Default/Code Cache/</string>
+    <string>/Library/Caches/Codex/Default/Partitions/codex-browser-app/Cache/Cache_Data/</string>
+    <string>/Library/Caches/Codex/Default/Partitions/codex-browser-app/Code Cache/</string>
+    <string>/Library/Caches/Google/Chrome/Default/Cache/Cache_Data/</string>
+    <string>/Library/Caches/Google/Chrome/Default/Code Cache/</string>
+    <string>/Library/Application Support/Slack/Cache/Cache_Data/</string>
+    <string>/Library/Application Support/Slack/Code Cache/</string>
+    <string>/Library/Application Support/Notion/Cache/Cache_Data/</string>
+    <string>/Library/Application Support/Notion/Code Cache/</string>
+    <string>/Library/Application Support/Notion/Partitions/notion/Cache/Cache_Data/</string>
+    <string>/Library/Application Support/Notion/Partitions/notion/Code Cache/</string>
+    <string>/Library/Application Support/Figma/DesktopProfile/v44/Cache/Cache_Data/</string>
+    <string>/Library/Application Support/Figma/DesktopProfile/v44/Code Cache/</string>
+    <string>/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/</string>
+    <string>/Library/Developer/Xcode/DerivedData/SDKExplicitPrecompiledModules/</string>
+    <string>/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/</string>
+    <string>/Library/Developer/Xcode/DerivedData/SymbolCache.noindex/</string>
+    <string>/Library/Developer/Xcode/DerivedData/CompilationCache.noindex/</string>
+  </array>
+</dict>
+</plist>
